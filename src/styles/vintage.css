@@ -835,7 +835,12 @@ body {
   animation: gentleElvesSway 4.8s ease-in-out infinite;
 }
 
+.elves-left .team-elves-img {
+  max-width: min(100%, 340px);
+}
+
 .elves-right .team-elves-img {
+  max-width: min(100%, 255px);
   animation-delay: 0.7s;
 }
 

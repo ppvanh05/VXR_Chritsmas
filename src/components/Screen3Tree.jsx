@@ -101,7 +101,7 @@ export default function Screen3Tree({
         <div className="team-elves-flank elves-left" aria-label="Các thành viên team bên trái">
           <img
             src="/assets/team-elves-left.png"
-            alt="Ba thành viên trong team hóa thân thành chú lùn Giáng sinh nắm tay nhau"
+            alt="Bốn thành viên trong team hóa thân thành chú lùn Giáng sinh nắm tay nhau"
             className="team-elves-img"
             draggable={false}
           />
